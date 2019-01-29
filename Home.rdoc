@@ -1,4 +1,5 @@
 日期选择器demo设置
+
 DatePicker datePicker = new DatePickerBuilder(new DatePickerParams())
                     .setAlignMode(PickerConstant.CENTER_ALIGN_MODE)
                     .setBtnStyle(PickerConstant.TOP_BTN_STYLE)
@@ -29,6 +30,7 @@ DatePicker datePicker = new DatePickerBuilder(new DatePickerParams())
 
 
 地址选择器demo设置
+
 AddressPicker addressPicker = new AddressPickerBuilder(this, new AddressPickerParams())
                     .setAlignMode(PickerConstant.LEFT_ALIGN_MODE)
                     .setBtnStyle(PickerConstant.BOTTOM_BTN_STYLE)
